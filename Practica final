@@ -10,9 +10,18 @@ for i in range(longitud):
 
 print("")
 print("Benvingut al joc de Mastermind!")
+print("")
 print("Els colors disponibles són: V (Vermell), B (Blau), G (Groc), E (Verd), T (Taronja), L (Lila).")
-print("Les pistes es donen com a 'X' per a un color correcte en la posició correcta, 'O' per a un color correcte en la posició incorrecta, i '·' per a un color incorrecte.")
-print("Tens", intents, "intents per endevinar el codi secret.\n")
+print("El codi secret té 4 colors i pot contenir colors repetits.")
+print("El teu objectiu és endevinar el codi secret en un màxim de 10 intents.")
+print("Després de cada intent, rebràs pistes sobre la teva jugada:")
+print("Esciu les inicials dels colors indicats al principi sense espais ni comes. ")
+print("Per exemple, 'VBGG' per Vermell, Blau, Groc, Groc.")
+print("'X' indica un color correcte en la posició correcta.")
+print("'O' indica un color correcte en la posició incorrecta.")
+print("'·' indica un color incorrecte.")
+print("")
+print("Tens", intents, "intents per endevinar el codi secret. A jugar!\n")
 
 intentactual=1
 guanyat=False
@@ -60,5 +69,6 @@ if guanyat:
     print("Felicitats! Has endevinat el codi secret en ", intentactual, "intents.")
 else:
     print("Ho sentim, has esgotat els intents. El codi secret era:", "".join(secret))
+    print("Més sort la propera vegada!")
 
 print("")
