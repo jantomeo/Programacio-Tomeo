@@ -16,3 +16,7 @@ Hola! 👋 Soc en Jan i aquest curs he escollit l'assignatura de Programació pe
 💡 Crec que aquesta assignatura em pot ajudar a adquirir nous coneixements, desenvolupar les meves habilitats i preparar-me per al meu futur acadèmic i professional.
 
 ⭐ *Benvinguts al meu repositori de projectes de programació!*
+
+**Projectes:**
+
+    **1.**: Mastermind
