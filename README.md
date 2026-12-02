@@ -19,4 +19,4 @@ Hola! 👋 Soc en Jan i aquest curs he escollit l'assignatura de Programació pe
 
 **Projectes:**
 
-    **1.**: Mastermind
+**1.**: Mastermind
