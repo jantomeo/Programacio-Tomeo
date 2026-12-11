@@ -19,4 +19,4 @@ Hola! 👋 Soc en Jan i aquest curs he escollit l'assignatura de Programació pe
 
 **Projectes:**
 
-**1.** Mastermind - https://jantomeo.pyscriptapps.com/twilight-voice/latest/
+**1.** <a href="https://jantomeo.pyscriptapps.com/twilight-voice/latest/Mastermind" target="_blank" rel="noopenernoneferrer"MasterMind</a>
