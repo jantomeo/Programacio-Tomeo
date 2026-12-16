@@ -1,1 +1,14 @@
+print("")
+nom=str(input("Introdueix el teu nom: "))
+entrades=int(input("Introdueix el nombre d'entrades: "))
+preu=float(input("Introdueix el preu de l'entrada: "))
 
+total=entrades*preu
+
+if entrades>=4:
+    pentrades=total-5
+    print("Descompte apicat!")
+else:
+    print("Sense descompte!")
+
+print("Hola",nom,"el total a pagar és:", total,"euros.")
