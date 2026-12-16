@@ -1,7 +1,7 @@
 print("")
-nom=str(input("Introdueix el teu nom: "))
-entrades=int(input("Introdueix el nombre d'entrades: "))
-preu=float(input("Introdueix el preu de l'entrada: "))
+nom=str(input("Nom: "))
+entrades=int(input("Quantes entrades vols?"))
+preu=float(input("Preu per entrada:"))
 
 total=entrades*preu
 
@@ -9,8 +9,8 @@ if entrades>=4:
     total=total-5
     print("Descompte apicat!")
 else:
-    print("Sense descompte!")
+    print("Sense descompte.")
 
 print("")
-print("Hola",nom,"el total a pagar és:", total,"euros.")
+print(f"Hola {nom}, el total a pagar és: {total} euros.")
 print("")
