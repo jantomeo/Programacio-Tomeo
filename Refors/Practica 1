@@ -6,7 +6,7 @@ preu=float(input("Introdueix el preu de l'entrada: "))
 total=entrades*preu
 
 if entrades>=4:
-    pentrades=total-5
+    total=total-5
     print("Descompte apicat!")
 else:
     print("Sense descompte!")
