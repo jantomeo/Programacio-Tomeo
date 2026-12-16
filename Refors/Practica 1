@@ -7,7 +7,7 @@ total=entrades*preu
 
 if entrades>=4:
     total=total-5
-    print("Descompte apicat!")
+    print("Descompte aplicat!")
 else:
     print("Sense descompte.")
 
