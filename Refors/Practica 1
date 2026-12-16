@@ -1,7 +1,7 @@
 print("")
 nom=str(input("Nom: "))
-entrades=int(input("Quantes entrades vols?"))
-preu=float(input("Preu per entrada:"))
+entrades=int(input("Quantes entrades vols? "))
+preu=float(input("Preu per entrada: "))
 
 total=entrades*preu
 
