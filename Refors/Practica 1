@@ -11,6 +11,5 @@ if entrades>=4:
 else:
     print("Sense descompte.")
 
-print("")
 print(f"Hola {nom}, el total a pagar és: {total} euros.")
 print("")
